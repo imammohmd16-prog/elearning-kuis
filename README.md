@@ -2,7 +2,7 @@
 
 **Proyek Akhir Mata Kuliah Pemrograman Website**  
 Pengembangan aplikasi web interaktif menggunakan HTML5, CSS3, dan Vanilla JavaScript.  
-**Laporan PDF:** [Laporan Proyek Akhir StatLab](docs/Laporan_Proyek_Akhir_StatLab.pdf)
+**Laporan PDF:** [Laporan Proyek Akhir StatLab](elearning-kuis/Laporan Statlab.pdf)
 
 ## 1. Deskripsi Aplikasi
 
