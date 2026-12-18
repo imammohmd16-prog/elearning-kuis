@@ -2,7 +2,6 @@
 
 **Proyek Akhir Mata Kuliah Pemrograman Website**  
 Pengembangan aplikasi web interaktif menggunakan HTML5, CSS3, dan Vanilla JavaScript.  
-**Laporan PDF:** [Laporan Proyek Akhir StatLab](elearning-kuis/Laporan Statlab.pdf)
 
 ## 1. Deskripsi Aplikasi
 
@@ -51,8 +50,7 @@ StatLab/
 ├── assets/
 │   ├── loncy.svg          # Maskot aplikasi
 │   └── screenshots/       # Screenshot hasil implementasi
-├── docs/
-│   └── wireframes/        # Rancangan/mockup antarmuka
+│   └── wireframe/         # Rancangan/mockup antarmuka
 └── README.md              # Dokumentasi proyek
 ```
 
@@ -62,15 +60,15 @@ Aplikasi memiliki enam halaman HTML yang saling terhubung melalui navigasi: Logi
 
 Rancangan berikut digunakan sebagai acuan visual dalam pengembangan StatLab. Papan rancangan merangkum beberapa halaman dan variasi tampilan aplikasi.
 
-![Papan rancangan antarmuka StatLab](docs/wireframes/wireframe-overview.jpg)
+![Papan rancangan antarmuka StatLab](assets/wireframe/Untitled.png)
 
 **Rancangan halaman login**
 
-![Rancangan halaman login StatLab](docs/wireframes/wireframe-login.jpg)
+![Rancangan halaman login StatLab](assets/wireframe/Main_margin.png)
 
 **Wireframe lobi kuis pada tampilan mobile**
 
-![Wireframe lobi kuis mobile](docs/wireframes/wireframe-lobi-kuis-mobile.jpg)
+![Wireframe lobi kuis mobile](docs/wireframes/WIREFRAME_LOBI_KUIS_(MOBILE).png)
 
 ## 5. Hasil Implementasi
 
