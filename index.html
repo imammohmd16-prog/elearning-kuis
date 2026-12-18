@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="StatLab: belajar statistika dengan materi, kalkulator, kuis arena, dan alarm belajar.">
+<title>Beranda | StatLab</title>
+<script src="js/auth.js"></script>
+<link rel="icon" type="image/svg+xml" href="assets/loncy.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="beranda">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/loncy.svg" alt="" width="42" height="42"><span>StatLab</span></a>
+  <div class="header-tools">
+    <span class="pill pill-flame" title="Streak belajar beruntun"><span class="icon" data-icon="flame"></span><b id="hdrStreak">0</b><span class="sr-only"> hari streak</span></span>
+    <span class="pill pill-xp" title="Total XP"><span class="icon" data-icon="bolt"></span><b id="hdrXp">0</b><span class="sr-only"> XP</span></span>
+    <button type="button" id="soundToggle" class="icon-btn" aria-label="Suara"></button>
+    <button type="button" id="themeToggle" class="icon-btn" aria-label="Ganti tema"></button>
+    <button type="button" id="logoutBtn" class="icon-btn" aria-label="Keluar" title="Keluar"><span class="icon" data-icon="logout"></span></button>
+  </div>
+  <nav class="main-nav" aria-label="Menu utama">
+      <a href="index.html" data-nav="beranda"><span class="icon" data-icon="home"></span><span class="nav-label">Beranda</span></a>
+      <a href="materi.html" data-nav="materi"><span class="icon" data-icon="book"></span><span class="nav-label">Materi</span></a>
+      <a href="kalkulator.html" data-nav="kalkulator"><span class="icon" data-icon="calc"></span><span class="nav-label">Kalkulator</span></a>
+      <a href="kuis.html" data-nav="kuis"><span class="icon" data-icon="play"></span><span class="nav-label">Kuis</span></a>
+      <a href="riwayat.html" data-nav="riwayat"><span class="icon" data-icon="history"></span><span class="nav-label">Riwayat</span></a>
+  </nav>
+</header>
+<main id="konten">
+<section class="hero" aria-labelledby="judulHero">
+  <div class="hero-text">
+    <p class="eyebrow">Belajar statistika rasa gim</p>
+    <h1 id="judulHero">Halo, <span id="sapa">calon statistisi</span>! Yuk taklukkan statistika bareng Loncy.</h1>
+    <p class="lead">20 materi ringkas dengan contoh hitung, kalkulator data lengkap dengan grafik tren, dan kuis arena yang bikin ketagihan. Kumpulkan XP, jaga streak, dan jangan lupa alarm belajarnya.</p>
+    <div class="actions">
+      <a class="btn btn-big btn-sun" href="kuis.html">Main kuis sekarang</a>
+      <a class="btn btn-big btn-glass" href="materi.html">Mulai dari materi</a>
+    </div>
+  </div>
+  <div class="hero-mascot">
+    <p class="bubble" id="bubble" role="status">Halo!</p>
+    <div class="mascot float" data-mood="cheer" data-size="230"></div>
+  </div>
+  <span class="deco d1" aria-hidden="true">σ</span><span class="deco d2" aria-hidden="true">x̄</span><span class="deco d3" aria-hidden="true">Σ</span><span class="deco d4" aria-hidden="true">π</span>
+</section>
+
+<section class="dash" aria-label="Progres belajar">
+  <article class="card goal-card">
+    <div class="ring" role="img" aria-label="Progres target XP harian">
+      <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52"/><circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52" transform="rotate(-90 60 60)"/></svg>
+      <strong id="ringTeks">0/50</strong>
+    </div>
+    <div><h2>Target hari ini</h2><p class="muted">Kumpulkan 50 XP untuk menjaga streak tetap menyala.</p></div>
+  </article>
+  <article class="card stat-card streak"><span class="icon big" data-icon="flame"></span><strong id="kartuStreak">0</strong><span id="kartuStreakInfo" class="muted">hari beruntun</span></article>
+  <article class="card stat-card"><span class="icon big xp" data-icon="bolt"></span><strong id="kartuXp">0</strong><span id="kartuLevel" class="muted">Level 1</span>
+    <div class="meter" aria-hidden="true"><span id="barLevel"></span></div></article>
+  <article class="card stat-card"><span class="icon big book" data-icon="book"></span><strong id="kartuMateri">0/20</strong><span class="muted">materi selesai dibaca</span></article>
+</section>
+
+<section class="two-col" aria-label="Pengingat dan metode belajar">
+  <form id="alarmForm" class="card panel alarm-panel" novalidate>
+    <div class="panel-head"><span class="icon big bell" data-icon="bell"></span><h2>Alarm belajar</h2></div>
+    <p class="muted">Seperti pengingat di aplikasi belajar bahasa: Loncy membangunkanmu di jam yang kamu pilih, selama kamu belum belajar hari itu.</p>
+    <label class="switch"><input type="checkbox" id="alarmAktif"><span class="slider" aria-hidden="true"></span><span>Aktifkan pengingat harian</span></label>
+    <label for="alarmJam">Jam belajar</label>
+    <input type="time" id="alarmJam" value="19:00">
+    <div class="filters" role="group" aria-label="Pilihan cepat jam">
+      <button type="button" class="chip" data-jam="07:00">Pagi 07:00</button>
+      <button type="button" class="chip" data-jam="13:00">Siang 13:00</button>
+      <button type="button" class="chip" data-jam="19:00">Malam 19:00</button>
+    </div>
+    <p class="error" id="alarmError" role="alert"></p>
+    <div class="actions"><button class="btn" type="submit">Simpan alarm</button><button class="btn btn-outline" type="button" id="alarmTes">Tes bunyi</button></div>
+    <p class="hint" id="alarmInfo" role="status"></p>
+  </form>
+  <article class="card panel">
+    <h2>Metode belajar di StatLab</h2>
+    <ol class="metode">
+      <li><strong>Baca</strong><span>Materi ringkas + rumus + contoh hitung langkah demi langkah.</span></li>
+      <li><strong>Praktik</strong><span>Tempel datamu di Kalkulator, bandingkan dengan hitungan manual.</span></li>
+      <li><strong>Uji</strong><span>Kuis arena memaksa kamu mengingat tanpa melihat catatan (active recall).</span></li>
+      <li><strong>Ulangi</strong><span>Soal yang salah masuk bank pengulangan sampai kamu menjawabnya benar.</span></li>
+    </ol>
+  </article>
+</section>
+
+<section class="steps" aria-labelledby="judulAlur">
+  <h2 id="judulAlur">Mau mulai dari mana?</h2>
+  <div class="grid">
+    <article class="card jump"><h3>Baca materi</h3><p class="muted">Dari populasi dan sampel sampai uji hipotesis dan regresi.</p><a class="btn btn-outline" href="materi.html">Buka materi</a></article>
+    <article class="card jump"><h3>Hitung datamu</h3><p class="muted">Mean, simpangan baku, kuartil, pencilan, dan grafik tren.</p><a class="btn btn-outline" href="kalkulator.html">Buka kalkulator</a></article>
+    <article class="card jump"><h3>Adu di arena</h3><p class="muted">60 soal, timer, poin kecepatan, dan 4 bot lawan.</p><a class="btn btn-outline" href="kuis.html">Masuk arena</a></article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>StatLab: media belajar Statistika bersama Loncy. Proyek Akhir Pemrograman Website (HTML5, CSS3, Vanilla JavaScript).</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="20 materi statistika lengkap dengan rumus dan contoh hitung.">
+<title>Materi | StatLab</title>
+<script src="js/auth.js"></script>
+<link rel="icon" type="image/svg+xml" href="assets/loncy.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="materi">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/loncy.svg" alt="" width="42" height="42"><span>StatLab</span></a>
+  <div class="header-tools">
+    <span class="pill pill-flame" title="Streak belajar beruntun"><span class="icon" data-icon="flame"></span><b id="hdrStreak">0</b><span class="sr-only"> hari streak</span></span>
+    <span class="pill pill-xp" title="Total XP"><span class="icon" data-icon="bolt"></span><b id="hdrXp">0</b><span class="sr-only"> XP</span></span>
+    <button type="button" id="soundToggle" class="icon-btn" aria-label="Suara"></button>
+    <button type="button" id="themeToggle" class="icon-btn" aria-label="Ganti tema"></button>
+    <button type="button" id="logoutBtn" class="icon-btn" aria-label="Keluar" title="Keluar"><span class="icon" data-icon="logout"></span></button>
+  </div>
+  <nav class="main-nav" aria-label="Menu utama">
+      <a href="index.html" data-nav="beranda"><span class="icon" data-icon="home"></span><span class="nav-label">Beranda</span></a>
+      <a href="materi.html" data-nav="materi"><span class="icon" data-icon="book"></span><span class="nav-label">Materi</span></a>
+      <a href="kalkulator.html" data-nav="kalkulator"><span class="icon" data-icon="calc"></span><span class="nav-label">Kalkulator</span></a>
+      <a href="kuis.html" data-nav="kuis"><span class="icon" data-icon="play"></span><span class="nav-label">Kuis</span></a>
+      <a href="riwayat.html" data-nav="riwayat"><span class="icon" data-icon="history"></span><span class="nav-label">Riwayat</span></a>
+  </nav>
+</header>
+<main id="konten">
+<section class="page-head" aria-labelledby="judulHal">
+  <div><p class="eyebrow dark">20 materi · 6 kategori</p><h1 id="judulHal">Materi Statistika</h1>
+  <p class="muted">Pilih topik, baca ringkasannya, pelajari contoh hitungnya, lalu uji lewat latihan.</p></div>
+  <div class="mascot" data-mood="happy" data-size="110"></div>
+</section>
+<section class="progress-card card" aria-label="Progres materi">
+  <p id="progresTeks" role="status">0 dari 20 materi selesai</p>
+  <div class="meter big" id="progresBar" role="progressbar" aria-valuemin="0" aria-valuenow="0" aria-valuemax="20" aria-label="Progres materi"><span id="barMateri"></span></div>
+</section>
+<section class="toolbar" aria-label="Cari dan filter materi">
+  <label class="sr-only" for="cari">Cari materi</label>
+  <input type="search" id="cari" placeholder="Cari materi, mis. simpangan baku" autocomplete="off">
+  <div class="filters" id="filterKategori" role="group" aria-label="Filter kategori"></div>
+</section>
+<p id="infoMateri" class="muted" role="status"></p>
+<section class="grid" id="daftarMateri" aria-label="Daftar materi"></section>
+
+<dialog id="dialogMateri" class="materi-dialog" aria-labelledby="judulDialog">
+  <button type="button" id="tutupDialog" class="icon-btn close" aria-label="Tutup materi">&times;</button>
+  <div class="dialog-scroll" id="scrollDialog"><article id="isiDialog"></article></div>
+  <div class="dialog-actions" id="aksiDialog"></div>
+</dialog>
+</main>
+<footer class="site-footer">
+  <p>StatLab: media belajar Statistika bersama Loncy. Proyek Akhir Pemrograman Website (HTML5, CSS3, Vanilla JavaScript).</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
