@@ -68,7 +68,7 @@ Rancangan berikut digunakan sebagai acuan visual dalam pengembangan StatLab. Pap
 
 **Wireframe lobi kuis pada tampilan mobile**
 
-![Wireframe lobi kuis mobile](docs/wireframes/wireframe-lobi-kuis(mobile).png)
+![Wireframe lobi kuis mobile](assets/wireframe/wireframe-lobi-kuis(mobile).png)
 
 ## 5. Hasil Implementasi
 
