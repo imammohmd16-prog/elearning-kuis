@@ -49,7 +49,7 @@ StatLab/
 │   └── script.js          # Logika, DOM, dan localStorage
 ├── assets/
 │   ├── loncy.svg          # Maskot aplikasi
-│   └── screenshots/       # Screenshot hasil implementasi
+│   ├── screenshots/       # Screenshot hasil implementasi
 │   └── wireframe/         # Rancangan/mockup antarmuka
 └── README.md              # Dokumentasi proyek
 ```
@@ -68,7 +68,7 @@ Rancangan berikut digunakan sebagai acuan visual dalam pengembangan StatLab. Pap
 
 **Wireframe lobi kuis pada tampilan mobile**
 
-![Wireframe lobi kuis mobile](docs/wireframes/WIREFRAME_LOBI_KUIS_(MOBILE).png)
+![Wireframe lobi kuis mobile](docs/wireframes/wireframe-lobi-kuis(mobile).png)
 
 ## 5. Hasil Implementasi
 
