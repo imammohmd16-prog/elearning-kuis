@@ -1,7 +1,8 @@
 # StatLab - Belajar Statistika Bersama Loncy
 
 **Proyek Akhir Mata Kuliah Pemrograman Website**  
-Pengembangan aplikasi web interaktif menggunakan HTML5, CSS3, dan Vanilla JavaScript.  
+Pengembangan aplikasi web interaktif menggunakan HTML5, CSS3, dan Vanilla JavaScript.
+https://statlab4.netlify.app/
 
 ## 1. Deskripsi Aplikasi
 
